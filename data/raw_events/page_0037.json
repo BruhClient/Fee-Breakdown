@@ -1,0 +1,3309 @@
+{
+  "payload": {
+    "NextToken": "AYADeBheZ_qHCKmGkj-W-prsEwYAXwABABVhd3MtY3J5cHRvLXB1YmxpYy1rZXkAREFscXhOczROemNJaTQrbkpZeUE4bW1NTFlZUmRYWnZNVTJJUE5ub0JEM2pyZUw2SzcxdWVEYnZtZDVyd1BabWFIQT09AAEAB2F3cy1rbXMAS2Fybjphd3M6a21zOnVzLWVhc3QtMToyNTg2NjM3NTUyMjE6a2V5LzM3ODVmNTE5LTU5N2QtNDM1Yy1iMGFkLTk1YzQ0ZmU2N2FjMQC4AQIBAHilwgBf7M0DFrH9K6sMKcj5fWE2N0CoFxOlgLIfG_85zAGBrANDW5sY_i4Ei42HEcAhAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMV9-tlmyUilPGazbIAgEQgDsSXbI7ztMFa4v2X5gl9mVdwxHvQCltKO7Wpf668bzU66SPzpGg0IpnPh0ObjsosKPSJ5G6tu9_SAXkZwIAAAAADAAAEAAAAAAAAAAAAAAAAAApTPnl_E03gtnw_JlbStGr_____wAAAAEAAAAAAAAAAAAAAAEAAAF1AfhYX8ESbgSG9YBPP0EVdKHRSa8QgWDsmjKJ1sRuFmSVRPpYofP9VS2HuygfcxziuY5-82jcf3URHCY1nvkoFx34eP8CCG43mc6jUil8J00pDaYVGRh7zx51jslntzXn4GsE792TbiI2MCCROvQ_Zuy4uRNnOvgPGngTFMA2CmIw31-aeKmRRdNUPoqze1PtF2yYCvhQsFDo-cfXw6hiBACJLOpRzSRHB_rxqTNfiTaAXEsxgrVnicuBOmactVtzLbM7K4TsjFMt_NRAhr96RULW3YxEfcBfZaS8hIfJGIhfMGtsVukhoquPnrP4tZEQEN3q0YEdePzeXM75UQPfBTURQS7lG-SfZeL78ArTMjGAR2AnBkJ-Jd4xJkKqohxmUcLQfOJt1ihvoIQ2xy0vqYRToWE1-Zsmurov1ycYmLVjikGoXgsO3rfas9VXe-F8IogzLu5-mTX9mntwZ22GqakK5tHYey28DIQJLhgeNux0UR3_KwaGUei0K7iFS60Mu2tn8awAZzBlAjEAhb_ZmwJvt5tq6kjrt_rlY3HHYaqniTro5bpmX6UYKtCPAVPMKoJMiG9HhYG02t-kAjBypPkvd2ZcxLC7tx1uqIKBc-BTtUYdPFwuSckzudyMQEk82-FWou7nZpoI1uy9V7o",
+    "FinancialEvents": {
+      "ShipmentEventList": [
+        {
+          "AmazonOrderId": "114-0643216-0899460",
+          "SellerOrderId": "114-0643216-0899460",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T09:48:23Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "PHN60x2-0722",
+              "OrderItemId": "151759541389401",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 36.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 2.87
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -7.38
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -5.55
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -2.87
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-5670182-5321802",
+          "SellerOrderId": "111-5670182-5321802",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:05:08Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "YZTC-Wx7A-0425",
+              "OrderItemId": "151943532614481",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 26.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 2.83
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -7.69
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -4.05
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -2.83
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-4597988-1405839",
+          "SellerOrderId": "111-4597988-1405839",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:10:41Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "WB8SetA-1224",
+              "OrderItemId": "151963581650001",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 39.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 2.94
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -8.64
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -5.7
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -2.94
+                      }
+                    }
+                  ]
+                }
+              ],
+              "PromotionList": [
+                {
+                  "PromotionType": "PromotionMetaDataDefinitionValue",
+                  "PromotionId": "PLM-204bb419-c563-4bbb-b870-82fc0b588736",
+                  "PromotionAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -2.0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-5994039-4461850",
+          "SellerOrderId": "112-5994039-4461850",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:19:03Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "WPCN14x4-0123",
+              "OrderItemId": "151894587290601",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 42.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 3.76
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -9.21
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -6.45
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -3.76
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-3673225-9845054",
+          "SellerOrderId": "114-3673225-9845054",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:22:46Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "PH40X2-122019",
+              "OrderItemId": "151927273222321",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 24.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 1.75
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -6.82
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -3.75
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -1.75
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-3934406-0531437",
+          "SellerOrderId": "112-3934406-0531437",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:28:48Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "WB4x4x2-1123",
+              "OrderItemId": "151870039497801",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 9.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.74
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -4.22
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -1.5
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -0.74
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "701-1866196-1894668",
+          "SellerOrderId": "701-1866196-1894668",
+          "MarketplaceName": "Amazon.ca",
+          "PostedDate": "2026-01-27T10:32:19Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "SWWPBL4x10-1022",
+              "OrderItemId": "151988258399161",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 34.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 1.57
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -9.29
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -4.72
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "Combined TCS+MTC",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "CAD",
+                        "CurrencyAmount": -1.57
+                      }
+                    }
+                  ]
+                }
+              ],
+              "PromotionList": [
+                {
+                  "PromotionType": "PromotionMetaDataDefinitionValue",
+                  "PromotionId": "PLM-d532e6fb-2dc8-4730-aa08-8ffaf8637ee4",
+                  "PromotionAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -3.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-6962904-5285042",
+          "SellerOrderId": "114-6962904-5285042",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:42:26Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "WB4x4x2-1123",
+              "OrderItemId": "152002370619641",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 9.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.83
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -4.22
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -1.5
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -0.83
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "701-4775484-1511405",
+          "SellerOrderId": "701-4775484-1511405",
+          "MarketplaceName": "Amazon.ca",
+          "PostedDate": "2026-01-27T10:51:38Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "YZT5005-BL16x2-1024",
+              "OrderItemId": "152012359191001",
+              "QuantityShipped": 1,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 42.99
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 5.59
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 6.99
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -11.97
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -6.45
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "Combined TCS+MTC",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "CAD",
+                        "CurrencyAmount": -5.59
+                      }
+                    }
+                  ]
+                }
+              ],
+              "PromotionList": [
+                {
+                  "PromotionType": "PromotionMetaDataDefinitionValue",
+                  "PromotionAmount": {
+                    "CurrencyCode": "CAD",
+                    "CurrencyAmount": -6.99
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-3559979-0021834",
+          "SellerOrderId": "113-3559979-0021834",
+          "MarketplaceName": "Amazon.com",
+          "PostedDate": "2026-01-27T10:58:14Z",
+          "ShipmentItemList": [
+            {
+              "SellerSKU": "GFM-H16.5x10-1224",
+              "OrderItemId": "151649271481481",
+              "QuantityShipped": 2,
+              "ItemChargeList": [
+                {
+                  "ChargeType": "Principal",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 26.98
+                  }
+                },
+                {
+                  "ChargeType": "Tax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 2.14
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrap",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "GiftWrapTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingCharge",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "ChargeType": "ShippingTax",
+                  "ChargeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemFeeList": [
+                {
+                  "FeeType": "FBAPerOrderFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "FBAPerUnitFulfillmentFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -17.48
+                  }
+                },
+                {
+                  "FeeType": "FBAWeightBasedFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "Commission",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": -4.04
+                  }
+                },
+                {
+                  "FeeType": "FixedClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "GiftwrapChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "ShippingChargeback",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "VariableClosingFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                },
+                {
+                  "FeeType": "DigitalServicesFee",
+                  "FeeAmount": {
+                    "CurrencyCode": "USD",
+                    "CurrencyAmount": 0.0
+                  }
+                }
+              ],
+              "ItemTaxWithheldList": [
+                {
+                  "TaxCollectionModel": "MarketplaceFacilitator",
+                  "TaxesWithheld": [
+                    {
+                      "ChargeType": "MarketplaceFacilitatorTax-Principal",
+                      "ChargeAmount": {
+                        "CurrencyCode": "USD",
+                        "CurrencyAmount": -2.14
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ShipmentSettleEventList": [],
+      "RefundEventList": [],
+      "GuaranteeClaimEventList": [],
+      "ChargebackEventList": [],
+      "PayWithAmazonEventList": [],
+      "ServiceProviderCreditEventList": [],
+      "RetrochargeEventList": [],
+      "RentalTransactionEventList": [],
+      "PerformanceBondRefundEventList": [],
+      "ProductAdsPaymentEventList": [],
+      "ServiceFeeEventList": [
+        {
+          "AmazonOrderId": "113-3056937-2528235",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-7675633-3350621",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-5577971-7001840",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-5577971-7001840",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-6109249-8981816",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-4124754-0535404",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-0161203-2605857",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-5713883-6028235",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-8287951-4627434",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-0556617-8426650",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-1606523-5603425",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-4553291-8486643",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-3075557-8272269",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-9955474-0725800",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-6658601-8593842",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-0161279-5937031",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-8017688-3984251",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-2152539-9359453",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-9244431-7788263",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-1196478-1778627",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-7293982-5755408",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.84
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-9126359-8415452",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-0226456-0668270",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-6089902-6125028",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-6566535-3813868",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.29
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-2415685-6488217",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-3648886-9629035",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-3444374-5998632",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-8431215-5843423",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-5057814-1278600",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-4711930-6908215",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-2261079-5996256",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-3422779-3787431",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-9289491-3181026",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-1620467-7730616",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-9645912-4082632",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-1074567-9472220",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-0785899-3449844",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-8825959-3049849",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-6632128-0198611",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-6816203-1326660",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-6761673-7705868",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.84
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-7421981-2537849",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-7421981-2537849",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.84
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-7141491-4509833",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-5850671-2316244",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-2037571-6842624",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-8802092-1479459",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-6105127-1407430",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-6926074-2621810",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-2530538-5709050",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-2530538-5709050",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-9582399-4772240",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-1612600-4254624",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-4221054-8332231",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-4221054-8332231",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-1001662-5343418",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-8585312-1246613",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-6412877-0716227",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-7449592-6205009",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-8860984-0773847",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-6726862-9440241",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-4509718-4763433",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-7891827-3942669",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.84
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-4896804-7699402",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-9409675-7073055",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-8025347-6341045",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-9327362-4321811",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-4891735-8147469",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.29
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-3058793-5647425",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-0349918-4553077",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-8168600-0609061",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-8168600-0609061",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-4993543-7759447",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-3810161-7649826",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-4928755-6888215",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-6162970-8733058",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-7298025-8371468",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-6386948-9795469",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-9121097-0065034",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-8805721-2072229",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-3401146-4631437",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-8067099-3070648",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-4105621-5059422",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-9479420-2433808",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-0267096-6983453",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-7033837-8913840",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-0115862-2552256",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "114-6629094-0007428",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "111-6675740-5525808",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-5857820-2191424",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-0007471-4721864",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "112-4076727-6717806",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 1.26
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "AmazonOrderId": "113-2481746-2667433",
+          "FeeReason": "WeightDimensionChange",
+          "FeeList": [
+            {
+              "FeeType": "FBAPerUnitFulfillmentFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.42
+              }
+            },
+            {
+              "FeeType": "FBAWeightBasedFee",
+              "FeeAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 0.0
+              }
+            }
+          ]
+        }
+      ],
+      "SellerDealPaymentEventList": [],
+      "DebtRecoveryEventList": [],
+      "LoanServicingEventList": [],
+      "AdjustmentEventList": [
+        {
+          "AdjustmentType": "REVERSAL_REIMBURSEMENT",
+          "PostedDate": "2026-01-27T10:10:46Z",
+          "AdjustmentAmount": {
+            "CurrencyCode": "USD",
+            "CurrencyAmount": 23.58
+          },
+          "AdjustmentItemList": [
+            {
+              "Quantity": "1",
+              "PerUnitAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 23.58
+              },
+              "TotalAmount": {
+                "CurrencyCode": "USD",
+                "CurrencyAmount": 23.58
+              },
+              "SellerSKU": "GFM-F30Cx10-0225",
+              "ProductDescription": "ShopLaLa Garden Fence (10 Panels) 12.5in(L) x 31in(H) Animal Barrier Fencing Rustproof Black Metal Wire Decorative Floral Flower Bed Edging for Landscape, Small Dog Fences Large Outdoor Yard Border"
+            }
+          ]
+        }
+      ],
+      "SAFETReimbursementEventList": [],
+      "SellerReviewEnrollmentPaymentEventList": [],
+      "FBALiquidationEventList": [],
+      "CouponPaymentEventList": [],
+      "ImagingServicesFeeEventList": [],
+      "NetworkComminglingTransactionEventList": [],
+      "AffordabilityExpenseEventList": [],
+      "AffordabilityExpenseReversalEventList": [],
+      "RemovalShipmentEventList": [],
+      "RemovalShipmentAdjustmentEventList": [],
+      "TrialShipmentEventList": [],
+      "TDSReimbursementEventList": [],
+      "AdhocDisbursementEventList": [],
+      "TaxWithholdingEventList": [],
+      "ChargeRefundEventList": [],
+      "FailedAdhocDisbursementEventList": [],
+      "ValueAddedServiceChargeEventList": [],
+      "CapacityReservationBillingEventList": [],
+      "EBTRefundReimbursementOnlyEventList": []
+    }
+  }
+}
