@@ -727,7 +727,10 @@ def main():
     print(f"\nUnique SKUs with fees: {fee_rows[fee_rows['seller_sku'] != '']['seller_sku'].nunique()}")
 
     df.to_csv(CSV_PATH, index=False)
+    parquet_path = CSV_PATH.with_suffix(".parquet")
+    df.to_parquet(parquet_path, compression="zstd", index=False)
     print(f"\nSaved to: {CSV_PATH}")
+    print(f"Saved to: {parquet_path}")
 
 
 if __name__ == "__main__":

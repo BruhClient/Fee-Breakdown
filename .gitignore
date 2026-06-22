@@ -1,4 +1,5 @@
 .env
 data/raw_events
+data/*.csv
 venv/
 __pycache__/

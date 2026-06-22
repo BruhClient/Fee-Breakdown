@@ -20,10 +20,15 @@ st.caption("Jan 1 - Jun 22, 2026 | SP-API Finances Data")
 # ── Data Loading ─────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    csvs = sorted(DATA_DIR.glob("fees_*.csv"))
-    if not csvs:
-        return None
-    df = pd.read_csv(csvs[-1], parse_dates=["date"])
+    parquets = sorted(DATA_DIR.glob("fees_*.parquet"))
+    if parquets:
+        df = pd.read_parquet(parquets[-1])
+        df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    else:
+        csvs = sorted(DATA_DIR.glob("fees_*.csv"))
+        if not csvs:
+            return None
+        df = pd.read_csv(csvs[-1], parse_dates=["date"])
     df["seller_sku"] = df["seller_sku"].fillna("").astype(str)
     df["fee_type"] = df["fee_type"].fillna("").astype(str)
     df["fee_category"] = df["fee_category"].fillna("").astype(str)
